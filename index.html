@@ -4,160 +4,167 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Jenova — Portfolio</title>
-
-    <!-- Meta: SEO + Social preview -->
-    <meta name="description" content="Jenova — Builder @ Jenovatech. Shipping secure, offline-first tools like SeedSafe and Project Feed (DeFi dashboards).">
-    <meta property="og:title" content="Jenova — Portfolio">
-    <meta property="og:description" content="Secure, offline-first tools. SeedSafe & Project Feed.">
-    <meta property="og:image" content="logo.png">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <!-- Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="logo.png" />
-
-    <!-- Styles -->
+    <meta name="description" content="Jenova — Builder @ Jenovatech. Shipping Klippod, SeedSafe, and Project Feed." />
+    <meta property="og:title" content="Jenova — Portfolio" />
+    <meta property="og:description" content="Video tools & secure apps. Klippod, SeedSafe, Project Feed." />
+    <meta property="og:image" content="logo.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="logo.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <!-- Subtle animated grid bg -->
-    <div class="bg-grid" aria-hidden="true"></div>
+    <div id="particles-js" aria-hidden="true"></div>
 
     <header class="site-header container">
-      <img src="logo.png" alt="Jenova logo" class="avatar" loading="lazy" decoding="async" />
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img src="logo.png" alt="Jenova logo" class="avatar" width="120" height="120" loading="eager" decoding="async" />
+      <p class="eyebrow">Jenovatech</p>
       <h1 class="title">Jenova</h1>
-      <p class="tagline">Builder @ Jenovatech — shipping secure, offline-first tools.</p>
+      <p class="tagline">Building tools people actually ship with — short-form video, offline security, and DeFi feeds.</p>
 
       <div class="cta-row">
-        <!-- Ganti href sesuai path SeedSafe kamu -->
-        <a class="btn btn-primary btn-gplay" href="seedsafe-site/index.html">Visit SeedSafe</a>
-        <a class="btn btn-ghost" href="seedsafe-site/recovery.html">Offline Recovery Tool</a>
-        <!-- CTA baru ke Project Feed -->
-        <!-- Ganti href ke path app feed kamu -->
-        <a class="btn btn-outline" href="project-feed/index.html">Open Project Feed</a>
+        <a class="btn btn-primary" href="klippod-site/">Open Klippod</a>
+        <a class="btn btn-ghost" href="seedsafe-site/index.html">Visit SeedSafe</a>
+        <a class="btn btn-outline" href="project-feed/index.html">Project Feed</a>
+      </div>
+
+      <div class="stat-row" aria-label="Highlights">
+        <div class="stat"><span class="stat-n">3</span><span class="stat-l">Products</span></div>
+        <div class="stat"><span class="stat-n">Android</span><span class="stat-l">+ Desktop</span></div>
+        <div class="stat"><span class="stat-n">Open</span><span class="stat-l">Source ethos</span></div>
       </div>
     </header>
 
     <main class="container">
-      <!-- Featured project -->
-      <section class="featured">
-        <!-- SeedSafe card (existing) -->
-        <div class="card card-glow">
-          <div class="card-body">
-            <div class="proj-head">
-              <img src="https://jenovatech1.github.io/seedsafe-site/assets/images/logo.png" alt="SeedSafe" class="proj-logo" loading="lazy" decoding="async" />
-              <div>
-                <h2 class="proj-title">SeedSafe</h2>
-                <p class="proj-sub">Offline Seed Phrase Manager • Open-source</p>
-              </div>
-            </div>
-
-            <p class="proj-desc">
-              100% offline, no tracking. AES-256-GCM + PBKDF2, biometric unlock, encrypted export (SSV1 QR / .ssv), and a browser-only recovery tool.
-            </p>
-
-            <div class="pill-row">
-              <span class="pill">AES-256-GCM</span>
-              <span class="pill">PBKDF2</span>
-              <span class="pill">Biometric</span>
-              <span class="pill">SSV1 QR</span>
-              <span class="pill">Offline</span>
-            </div>
-
-            <div class="proj-actions">
-              <a class="btn btn-primary btn-gplay" href="seedsafe-site/index.html">Open Landing</a>
-              <a class="btn btn-outline" href="https://github.com/jenovatech1/seedsafe-app" target="_blank" rel="noopener">GitHub App</a>
-              <a class="btn btn-outline" href="https://github.com/jenovatech1/seedsafe-site" target="_blank" rel="noopener">GitHub Site</a>
-            </div>
-          </div>
+      <section class="featured" aria-label="Projects">
+        <div class="section-head">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-sub">Pick a product — landing pages, downloads, and source.</p>
         </div>
 
-        <!-- NEW: Project Feed card -->
-        <div class="card card-glow">
-          <div class="card-body">
-            <div class="proj-head">
-              <!-- Simple inline SVG logo biar ringan -->
-              <div class="proj-logo proj-logo-dark" aria-hidden="true">
-                <img src="https://jenovatech1.github.io/logo.png" alt="Logo" class="proj-logo" loading="lazy" decoding="async" />
+        <!-- Klippod featured -->
+        <article class="card card-glow card-featured">
+          <div class="card-media" aria-hidden="true">
+            <div class="phone-mini">
+              <div class="phone-mini-screen">
+                <div class="mini-bar"></div>
+                <div class="mini-title">WAIT — this changes everything</div>
+                <div class="mini-sub">TTS + Title Card</div>
+                <div class="mini-cap">karaoke · auto cut · zoom</div>
               </div>
-              <div>
-                <h2 class="proj-title">Project Feed <span class="badge-new">NEW</span></h2>
-                <p class="proj-sub">DeFi dashboards — TVL, Fees/Revenue, Prices (DeFiLlama + CoinGecko)</p>
-              </div>
-            </div>
-
-            <p class="proj-desc">
-              Mobile-first feed untuk protokol DeFi: filter per chain, sort (Δ7D/TVL/Fees/Revenue/ΔPrice), watchlist, dan sheet detail dengan grafik TVL 30D, market data, serta link GitHub/CoinGecko/DeFiLlama.
-            </p>
-
-            <div class="pill-row">
-              <span class="pill">DeFiLlama API</span>
-              <span class="pill">CoinGecko</span>
-              <span class="pill">Fees/Revenue</span>
-              <span class="pill">TVL Chart</span>
-              <span class="pill">Watchlist</span>
-            </div>
-
-            <div class="proj-actions">
-              <!-- Ganti href ke path app feed kamu -->
-              <a class="btn btn-primary" href="project-feed/index.html">Open Project Feed</a>
-              <a class="btn btn-outline" href="https://defillama.com" target="_blank" rel="noopener">DeFiLlama</a>
-              <a class="btn btn-outline" href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>
             </div>
           </div>
+          <div class="card-body">
+            <div class="proj-head">
+              <div class="proj-logo proj-logo-klip" aria-hidden="true">K</div>
+              <div>
+                <h2 class="proj-title">Klippod <span class="badge-new">HOT</span></h2>
+                <p class="proj-sub">Auto clip → Shorts / Reels / TikTok • Android + Windows</p>
+              </div>
+            </div>
+            <p class="proj-desc">
+              Turn long videos into viral-ready shorts: AI hooks, ASS subtitles, TTS + title cards, dual split, emphasis zoom, and one-tap export — on phone or desktop.
+            </p>
+            <div class="pill-row">
+              <span class="pill">Auto Cut</span>
+              <span class="pill">AI Hooks</span>
+              <span class="pill">TTS</span>
+              <span class="pill">Subtitles</span>
+              <span class="pill">Desktop</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn btn-primary" href="klippod-site/">Open Landing</a>
+              <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.jenovatech.klippod" target="_blank" rel="noopener">Play Store</a>
+              <a class="btn btn-outline" href="https://lynk.id/jenovatech/g54elo0m0m8j" target="_blank" rel="noopener">Windows</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="card-grid">
+          <article class="card card-glow">
+            <div class="card-body">
+              <div class="proj-head">
+                <img src="https://jenovatech1.github.io/seedsafe-site/assets/images/logo.png" alt="" class="proj-logo" width="40" height="40" loading="lazy" decoding="async" />
+                <div>
+                  <h2 class="proj-title">SeedSafe</h2>
+                  <p class="proj-sub">Offline Seed Phrase Manager</p>
+                </div>
+              </div>
+              <p class="proj-desc">100% offline. AES-256-GCM + PBKDF2, biometric unlock, encrypted export (SSV1 QR / .ssv), browser recovery tool.</p>
+              <div class="pill-row">
+                <span class="pill">AES-256-GCM</span>
+                <span class="pill">Biometric</span>
+                <span class="pill">Offline</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-primary" href="seedsafe-site/index.html">Open Landing</a>
+                <a class="btn btn-outline" href="seedsafe-site/recovery.html">Recovery</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card-glow">
+            <div class="card-body">
+              <div class="proj-head">
+                <img src="logo.png" alt="" class="proj-logo" width="40" height="40" loading="lazy" decoding="async" />
+                <div>
+                  <h2 class="proj-title">Project Feed</h2>
+                  <p class="proj-sub">DeFi dashboards — TVL, Fees, Prices</p>
+                </div>
+              </div>
+              <p class="proj-desc">Mobile-first feed: filter by chain, sort Δ7D/TVL/Fees, watchlist, TVL charts, DeFiLlama + CoinGecko.</p>
+              <div class="pill-row">
+                <span class="pill">DeFiLlama</span>
+                <span class="pill">CoinGecko</span>
+                <span class="pill">Watchlist</span>
+              </div>
+              <div class="proj-actions">
+                <a class="btn btn-primary" href="project-feed/index.html">Open Feed</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
-      <!-- Social links -->
       <section class="social">
         <h2 class="section-title">Find me on</h2>
         <ul class="social-grid">
           <li>
             <a class="social-card" href="https://x.com/jenovatech" target="_blank" rel="noopener">
-              <span class="icon">
-                <!-- X/Twitter -->
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h3l-7.5 8.56L22 22h-6.9l-4.3-5.9L5.6 22H2.5l8-9.16L2 2h7l3.9 5.4L18 2z"/></svg>
-              </span>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h3l-7.5 8.56L22 22h-6.9l-4.3-5.9L5.6 22H2.5l8-9.16L2 2h7l3.9 5.4L18 2z"/></svg></span>
               <span class="label">@jenovatech</span>
             </a>
           </li>
           <li>
             <a class="social-card" href="https://instagram.com/jenovatech1/" target="_blank" rel="noopener">
-              <span class="icon">
-                <!-- Instagram -->
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A5.5 5.5 0 1 0 17.5 13 5.5 5.5 0 0 0 12 7.5zm0 9A3.5 3.5 0 1 1 15.5 13 3.5 3.5 0 0 1 12 16.5zM18 6.2a1.2 1.2 0 1 0 1.2 1.2A1.2 1.2 0 0 0 18 6.2z"/></svg>
-              </span>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A5.5 5.5 0 1 0 17.5 13 5.5 5.5 0 0 0 12 7.5zm0 9A3.5 3.5 0 1 1 15.5 13 3.5 3.5 0 0 1 12 16.5zM18 6.2a1.2 1.2 0 1 0 1.2 1.2A1.2 1.2 0 0 0 18 6.2z"/></svg></span>
               <span class="label">Instagram</span>
             </a>
           </li>
           <li>
             <a class="social-card" href="https://youtube.com/@jenovatech" target="_blank" rel="noopener">
-              <span class="icon">
-                <!-- YouTube -->
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.4.6A3 3 0 0 0 .5 6.2 31.8 31.8 0 0 0 0 12a31.8 31.8 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2.1.6 9.4.6 9.4.6s7.3 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.8 31.8 0 0 0 24 12a31.8 31.8 0 0 0-.5-5.8zM9.8 15.5V8.5l6.3 3.5z"/></svg>
-              </span>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.4.6A3 3 0 0 0 .5 6.2 31.8 31.8 0 0 0 0 12a31.8 31.8 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2.1.6 9.4.6 9.4.6s7.3 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.8 31.8 0 0 0 24 12a31.8 31.8 0 0 0-.5-5.8zM9.8 15.5V8.5l6.3 3.5z"/></svg></span>
               <span class="label">YouTube</span>
             </a>
           </li>
           <li>
             <a class="social-card" href="https://tiktok.com/@jenovatech" target="_blank" rel="noopener">
-              <span class="icon">
-                <!-- TikTok -->
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5a7.5 7.5 0 0 1-5-2.1V17a6 6 0 1 1-6-6 5.9 5.9 0 0 1 .9.07V13a3 3 0 1 0 3 3V2h3a4.5 4.5 0 0 0 4.1 4.4z"/></svg>
-              </span>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.5a7.5 7.5 0 0 1-5-2.1V17a6 6 0 1 1-6-6 5.9 5.9 0 0 1 .9.07V13a3 3 0 1 0 3 3V2h3a4.5 4.5 0 0 0 4.1 4.4z"/></svg></span>
               <span class="label">TikTok</span>
             </a>
           </li>
           <li>
             <a class="social-card" href="https://medium.com/@jenovatech" target="_blank" rel="noopener">
-              <span class="icon">
-                <!-- Medium -->
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 2 5V5h6l4.7 10.5L17 5h5v.2l-1.7 1.6a1 1 0 0 0-.3.9v8.7a1 1 0 0 0 .3.9l1.6 1.6V19h-7v-.2l1.7-1.7a1 1 0 0 0 .3-.9V8.9L14 19H13L8.8 8.7v7.9a2 2 0 0 0 .6 1.4l2 2V20H2v-.2l2-2a2 2 0 0 0 .6-1.4z"/></svg>
-              </span>
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 2 5V5h6l4.7 10.5L17 5h5v.2l-1.7 1.6a1 1 0 0 0-.3.9v8.7a1 1 0 0 0 .3.9l1.6 1.6V19h-7v-.2l1.7-1.7a1 1 0 0 0 .3-.9V8.9L14 19H13L8.8 8.7v7.9a2 2 0 0 0 .6 1.4l2 2V20H2v-.2l2-2a2 2 0 0 0 .6-1.4z"/></svg></span>
               <span class="label">Medium</span>
+            </a>
+          </li>
+          <li>
+            <a class="social-card" href="https://github.com/jenovatech1" target="_blank" rel="noopener">
+              <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-3 .7-3.7-1.4-3.7-1.4-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.8-.4 1.6-.9.1-.8.4-1.2.8-1.5-2.4-.3-5-1.2-5-5.4 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.3 10.3 0 0 1 5.4 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4.2-2.6 5.1-5 5.4.4.3.8 1 .8 2v2.9c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></span>
+              <span class="label">GitHub</span>
             </a>
           </li>
         </ul>
@@ -166,13 +173,11 @@
 
     <footer class="site-footer">
       <div class="container">
-        <p>© <span id="y"></span> Jenova. All Rights Reserved.</p>
+        <p>© <span id="y"></span> Jenova · Jenovatech. All Rights Reserved.</p>
       </div>
     </footer>
 
-    <script>
-      // Tahun otomatis
-      document.getElementById('y').textContent = new Date().getFullYear();
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>
